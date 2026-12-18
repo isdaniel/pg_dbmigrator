@@ -390,3 +390,8 @@ See [BENCHMARK.md](BENCHMARK.md) for migration performance results across 10 GB 
   failures are logged but do not abort cutover — inspect the warnings
   and re-`setval` manually if needed, or pre-grant `USAGE` on the
   sequences before the migration.
+
+## Resources
+
+- [Blog post](https://isdaniel.github.io/pg-migrator-online-postgresql-migration/)
+- [Blog homepage](https://isdaniel.github.io/)
